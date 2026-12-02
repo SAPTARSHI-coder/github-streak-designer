@@ -1,85 +1,67 @@
-# GitHub Streak Designer (UI Frontend)
-
 <div align="center">
 
-**A beautiful, interactive visual editor to customize and generate dynamic GitHub Streak cards for your profile.**
+# GitHub Streak Designer
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![HTML5 & CSS3](https://img.shields.io/badge/Tech-HTML%20%7C%20CSS%20%7C%20JS-f06529.svg)](https://developer.mozilla.org/)
+**Visual Theme Studio & Live Customizer for GitHub Profile Contribution Streak Cards**
 
-![Designer Preview](https://raw.githubusercontent.com/SAPTARSHI-coder/github-streak-designer/main/docs/ui-preview.png)
+<p align="center">
+[![Live](https://img.shields.io/badge/Live-github--streak--designer.vercel.app-0ea5e9?style=flat-square&logo=vercel)](https://github-streak-designer.vercel.app) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![SVG](https://img.shields.io/badge/SVG_Cards-FFB13B?style=flat-square&logo=svg&logoColor=black)
+</p>
+
+<p align="center"><a href="https://github-streak-designer.vercel.app"><strong>🚀 Launch Live Deployment → github-streak-designer.vercel.app</strong></a></p>
 
 </div>
 
 ---
 
-## 🏗️ The Architecture: Two-Part System
+## Overview
 
-This project works in tandem with a private backend API. We split the architecture into two pieces for maximum security and ease of use:
+Interactive browser-based customizer for designing and previewing GitHub contribution streak SVG cards—generating instant copy-paste Markdown and HTML snippets for GitHub profile READMEs.
 
-1. **The Backend API (`github-streak-tracker`)**: A serverless Vercel function that securely holds your GitHub Token, fetches your raw contribution data from GitHub's GraphQL API, and renders the SVG. 
-2. **The Designer UI (This Repository)**: A purely frontend, static HTML/CSS/JS website. It provides a visual editor where you can pick templates, tweak colors, and copy the final generated URL.
+## Key Highlights
 
-When you copy the Markdown code from this Designer UI, it points to your secure backend to generate the live, real-time image.
+- **Live Visual Customizer (`customizer.html`)**: Tune colors, borders, typography, and layout with real-time SVG preview.
+- **Instant Embed Export**: Copies ready-to-paste Markdown/HTML directly for your GitHub profile.
+- **Open-Source Governance**: Includes `LICENSE`, `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, and `SECURITY.md`.
 
----
+## Tech Stack
 
-## 🚀 How to Deploy
+| Layer | Technologies |
+| :--- | :--- |
+| **Frontend** | HTML5, CSS3 (`css/`), Vanilla JavaScript |
+| **Hosting** | Vercel (`github-streak-designer.vercel.app`) |
 
-Because this repository is 100% static (HTML, CSS, JS), you can deploy it anywhere in seconds. 
+## Repository Structure
 
-### Option A: Deploy to Vercel (Recommended)
-1. Go to your [Vercel Dashboard](https://vercel.com/dashboard).
-2. Click **Add New → Project**.
-3. Import your `github-streak-designer` repository.
-4. Click **Deploy**. Vercel will automatically detect that it's a static site. No build commands necessary.
+```text
+github-streak-designer/
+├── .gitignore
+├── CODE_OF_CONDUCT.md
+├── CONTRIBUTING.md
+├── LICENSE
+├── README.md
+├── SECURITY.md
+├── css/
+├── customizer.html
+├── docs/
+├── index.html
+├── js/
+└── vercel.json
+```
 
-### Option B: Deploy to GitHub Pages (Free)
-1. Go to this repository's **Settings** on GitHub.
-2. Click on **Pages** in the left sidebar.
-3. Under **Source**, select `Deploy from a branch`.
-4. Choose the `main` branch and click **Save**.
-5. Your designer will be live at `https://your-username.github.io/github-streak-designer/` in a few minutes!
-
----
-
-## ⚙️ How it Works
-
-1. Open the live URL of your deployed Designer UI.
-2. Use the live preview to customize:
-   - **Templates**: Ember, Frost, Neon.
-   - **Palettes**: Dark, Dracula, Catppuccin, Nord, Light, or fully Custom.
-   - **Layouts**: Row, Stacked, Hero.
-   - **Fonts**: Inter, JetBrains Mono, Space Grotesk, Monospace.
-3. Once you love how the preview looks, click **Copy README link**.
-4. Paste the copied `![GitHub Streak](...)` markdown directly into your GitHub Profile's `README.md`.
-
----
-
-## 💻 Local Development
-
-No build steps, no Node modules, no Webpack. Just open the `index.html` file in your browser.
+## Quick Start
 
 ```bash
 git clone https://github.com/SAPTARSHI-coder/github-streak-designer.git
 cd github-streak-designer
-
-# Open customizer.html directly in your web browser:
-start customizer.html # (Windows)
-open customizer.html  # (Mac)
+open customizer.html
 ```
 
 ---
 
-## 🔗 Customizing the Backend Link
-
-If you ever deploy a new backend, simply edit `js/customizer.js` to point to the new URL:
-
-```javascript
-// js/customizer.js - Line 14
-var API_BASE = 'https://your-new-backend-url.vercel.app';
-```
-
 <div align="center">
-Made with ♥ by <b>SAPTARSHI SADHU</b>
+  Built by <a href="https://saptarshisadhu.in"><strong>Saptarshi Sadhu</strong></a> ·
+  <a href="https://github.com/SAPTARSHI-coder">GitHub</a> ·
+  <a href="https://orcid.org/0009-0009-7505-1973">ORCID</a> ·
+  <a href="https://www.linkedin.com/in/saptarshi-sadhu/">LinkedIn</a>
 </div>
